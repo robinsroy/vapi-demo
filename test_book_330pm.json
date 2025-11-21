@@ -1,0 +1,19 @@
+{
+    "message": {
+        "type": "tool-calls",
+        "toolCallList": [
+            {
+                "id": "call_book_330pm",
+                "type": "function",
+                "function": {
+                    "name": "book_appointment",
+                    "arguments": {
+                        "date": "November 22nd",
+                        "time": "3:30 PM",
+                        "patient_name": "Alice"
+                    }
+                }
+            }
+        ]
+    }
+}

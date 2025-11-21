@@ -1,0 +1,19 @@
+{
+    "message": {
+        "type": "tool-calls",
+        "toolCallList": [
+            {
+                "id": "call_book_test",
+                "type": "function",
+                "function": {
+                    "name": "book_appointment",
+                    "arguments": {
+                        "date": "November 22nd",
+                        "time": "11 AM",
+                        "patient_name": "John Doe"
+                    }
+                }
+            }
+        ]
+    }
+}

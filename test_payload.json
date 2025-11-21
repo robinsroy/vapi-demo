@@ -1,0 +1,31 @@
+{
+  "message": {
+    "type": "tool-calls",
+    "toolCalls": [
+      {
+        "id": "call_test123",
+        "type": "function",
+        "function": {
+          "name": "check_availability",
+          "arguments": {
+            "appointmentDate": "November 22nd",
+            "appointmentTime": "3:30 PM"
+          }
+        }
+      }
+    ],
+    "toolCallList": [
+      {
+        "id": "call_test123",
+        "type": "function",
+        "function": {
+          "name": "check_availability",
+          "arguments": {
+            "appointmentDate": "November 22nd",
+            "appointmentTime": "3:30 PM"
+          }
+        }
+      }
+    ]
+  }
+}

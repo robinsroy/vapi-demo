@@ -1,0 +1,18 @@
+{
+    "message": {
+        "type": "tool-calls",
+        "toolCallList": [
+            {
+                "id": "test_11am_after_booking",
+                "type": "function",
+                "function": {
+                    "name": "check_availability",
+                    "arguments": {
+                        "appointmentDate": "November 22nd",
+                        "appointmentTime": "11 AM"
+                    }
+                }
+            }
+        ]
+    }
+}
